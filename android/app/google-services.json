@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "856173362713",
+    "project_id": "chat-be520",
+    "storage_bucket": "chat-be520.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:856173362713:android:cabb8b57b7fdc386adb488",
+        "android_client_info": {
+          "package_name": "com.example.t_m"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBraybzCpZDpF9lG2W_K7EQDPscqNaW6DA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
